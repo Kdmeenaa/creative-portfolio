@@ -1,0 +1,1 @@
+import{i as e}from"./react-vendor-BSnrOu6i.js";export{e as default};
